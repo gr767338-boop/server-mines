@@ -1,0 +1,2 @@
+# server-mines
+Server apropriador
